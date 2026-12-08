@@ -1,0 +1,25 @@
+{
+  "project": {
+    "name": "AstroRAG",
+    "domain": "Aerospace Engineering and Spaceflight"
+  },
+  "dataset": {
+    "source": "wikimedia/wikipedia",
+    "config": "20231101.simple",
+    "license": "CC BY-SA 3.0",
+    "targetDocsRange": [500, 10000]
+  },
+  "models": {
+    "embedding": "Xenova/all-MiniLM-L6-v2",
+    "llm": "qwen2.5:7b",
+    "ollamaHost": "http://localhost:11434"
+  },
+  "vectorStore": {
+    "provider": "vectra",
+    "indexPath": "./data/index"
+  },
+  "chunking": {
+    "chunkSizeTokens": 300,
+    "overlapRatio": 0.15
+  }
+}
