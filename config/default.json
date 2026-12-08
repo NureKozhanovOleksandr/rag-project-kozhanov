@@ -6,8 +6,15 @@
   "dataset": {
     "source": "wikimedia/wikipedia",
     "config": "20231101.simple",
+    "split": "train",
     "license": "CC BY-SA 3.0",
     "targetDocsRange": [500, 10000]
+  },
+  "ingestion": {
+    "targetDocCount": 1500,
+    "batchSize": 100,
+    "maxScannedRows": 60000,
+    "rawOutputPath": "data/raw/spaceflight_raw.jsonl"
   },
   "models": {
     "embedding": "Xenova/all-MiniLM-L6-v2",
