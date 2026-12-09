@@ -1,0 +1,651 @@
+{
+  "model": "qwen2.5:7b",
+  "totalQueries": 32,
+  "positiveQueries": 28,
+  "negativeQueries": 4,
+  "metrics": {
+    "recallAt5": "89.3% (25/28)",
+    "contractComplianceAll": "100.0% (32/32)",
+    "validCitedPositiveAnswers": "96.4% (27/28)",
+    "correctNegativeRefusals": "100.0% (4/4)"
+  },
+  "records": [
+    {
+      "id": "q01",
+      "type": "standard",
+      "query": "Which Apollo mission suffered an oxygen tank explosion in April 1970?",
+      "retrievedIds": [
+        "115532_c0",
+        "24510_c4",
+        "24510_c3",
+        "320685_c2",
+        "357550_c4"
+      ],
+      "recallHit": true,
+      "answer": "Apollo 13 suffered an oxygen tank explosion in April 1970 [115532_c0].",
+      "citedChunkIds": [
+        "115532_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q02",
+      "type": "standard",
+      "query": "Where can I find a chronology of spacecraft launched in 2006?",
+      "retrievedIds": [
+        "44643_c0",
+        "67147_c1",
+        "415513_c0",
+        "189031_c0",
+        "906724_c0"
+      ],
+      "recallHit": true,
+      "answer": "You can find a chronology of spacecraft launched in 2006 in the source [44643_c0].",
+      "citedChunkIds": [
+        "44643_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q03",
+      "type": "standard",
+      "query": "When was the Saturn moon Jarnsaxa discovered and by whom?",
+      "retrievedIds": [
+        "80328_c0",
+        "24265_c0",
+        "80463_c0",
+        "63233_c0",
+        "80480_c0"
+      ],
+      "recallHit": true,
+      "answer": "Jarnsaxa, also known as Saturn L (provisional designation S/2006 S 6), was discovered on June 26, 2006, by Scott S. Sheppard, David C. Jewitt, Jan Kleyna, and Brian G. Marsden [80328_c0].",
+      "citedChunkIds": [
+        "80328_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q04",
+      "type": "standard",
+      "query": "Who discovered Jupiter's retrograde moon Ananke in 1951?",
+      "retrievedIds": [
+        "81349_c0",
+        "81108_c0",
+        "80842_c0",
+        "81155_c0",
+        "80944_c0"
+      ],
+      "recallHit": true,
+      "answer": "Ananke, a retrograde non-spherical moon of Jupiter, was found by Seth Barnes Nicholson at Mount Wilson Observatory in 1951 [81349_c0].",
+      "citedChunkIds": [
+        "81349_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q05",
+      "type": "standard",
+      "query": "When did NASA's New Horizons spacecraft arrive at the Pluto-Charon system?",
+      "retrievedIds": [
+        "92466_c0",
+        "355753_c0",
+        "29564_c1",
+        "29564_c0",
+        "869138_c0"
+      ],
+      "recallHit": true,
+      "answer": "New Horizons arrived at the Pluto-Charon system on July 14, 2015 [92466_c0].",
+      "citedChunkIds": [
+        "92466_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q06",
+      "type": "standard",
+      "query": "Who was the first American astronaut to orbit the Earth?",
+      "retrievedIds": [
+        "120172_c0",
+        "759685_c0",
+        "323796_c0",
+        "585365_c0",
+        "424898_c0"
+      ],
+      "recallHit": true,
+      "answer": "John Glenn was the first American astronaut to orbit the Earth [120172_c0].",
+      "citedChunkIds": [
+        "120172_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q07",
+      "type": "standard",
+      "query": "What was the first spacecraft to carry a human into outer space?",
+      "retrievedIds": [
+        "187969_c0",
+        "6793_c1",
+        "510109_c0",
+        "31894_c0",
+        "321056_c0"
+      ],
+      "recallHit": true,
+      "answer": "Vostok 1 was the first flight to take a human into space [187969_c0]. Yuri Gagarin, a cosmonaut from the Soviet Union, was the first person to go into outer space during this mission on April 12, 1961 [187969_c0].",
+      "citedChunkIds": [
+        "187969_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q08",
+      "type": "standard",
+      "query": "Which NASA spacecraft became the first to orbit another planet?",
+      "retrievedIds": [
+        "119571_c0",
+        "415513_c0",
+        "303262_c1",
+        "357386_c0",
+        "312153_c0"
+      ],
+      "recallHit": false,
+      "answer": "The Magellan spacecraft became the first to orbit another planet, Venus [357386_c0].",
+      "citedChunkIds": [
+        "357386_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q09",
+      "type": "standard",
+      "query": "When was the Japanese artificial satellite Jikiken launched into orbit?",
+      "retrievedIds": [
+        "336264_c0",
+        "336168_c0",
+        "336272_c0",
+        "336259_c0",
+        "336157_c0"
+      ],
+      "recallHit": true,
+      "answer": "Jikiken was launched into orbit on September 16, 1978 [336264_c0].",
+      "citedChunkIds": [
+        "336264_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "query": "What did the Apollo 8 crew read during their Christmas Eve broadcast from lunar orbit?",
+      "retrievedIds": [
+        "427208_c0",
+        "427208_c1",
+        "115532_c0",
+        "323383_c0",
+        "24510_c3"
+      ],
+      "recallHit": true,
+      "answer": "During the Christmas Eve broadcast from lunar orbit, the Apollo 8 crew read from the Book of Genesis [427208_c0]. Specifically, Bill Anders, Jim Lovell, and Frank Borman read verses 1 through 10 of the Authorized King James Version text.",
+      "citedChunkIds": [
+        "427208_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "query": "On which Space Shuttle mission did Payload Specialist Robert J. Cenker fly?",
+      "retrievedIds": [
+        "597001_c3",
+        "597001_c0",
+        "597001_c2",
+        "597001_c4",
+        "597001_c1"
+      ],
+      "recallHit": true,
+      "answer": "Robert J. Cenker flew on the Space Shuttle mission STS-61-C [597001_c2].",
+      "citedChunkIds": [
+        "597001_c2"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 2
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "query": "Which NASA center did Space Shuttle manager Alex McCool work at?",
+      "retrievedIds": [
+        "775488_c0",
+        "791836_c0",
+        "37690_c2",
+        "295883_c0",
+        "597001_c1"
+      ],
+      "recallHit": true,
+      "answer": "Alex McCool worked at the NASA George C. Marshall Space Flight Center in Huntsville, Alabama [775488_c0].",
+      "citedChunkIds": [
+        "775488_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "query": "What is Virgin Orbit's air-launched two-stage orbital rocket called?",
+      "retrievedIds": [
+        "816174_c0",
+        "807589_c0",
+        "816176_c0",
+        "901049_c0",
+        "357719_c0"
+      ],
+      "recallHit": true,
+      "answer": "Virgin Orbit's air-launched two-stage orbital rocket is called LauncherOne [816174_c0].",
+      "citedChunkIds": [
+        "816174_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "query": "Which company founded by Sheyene Gerardi works on robotics for NASA and the ISS?",
+      "retrievedIds": [
+        "865786_c2",
+        "865786_c0",
+        "865786_c1",
+        "865786_c3",
+        "934878_c0"
+      ],
+      "recallHit": true,
+      "answer": "Sheyene Technology, one of her businesses, builds its own robots for mining operations and is involved in various projects and activities within NASA, including the International Space Station, robotic missions, and international space launches [865786_c2].",
+      "citedChunkIds": [
+        "865786_c2"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "query": "Why are comets often described as dirty snowballs?",
+      "retrievedIds": [
+        "168_c0",
+        "2812_c0",
+        "4417_c0",
+        "168_c1",
+        "102919_c1"
+      ],
+      "recallHit": true,
+      "answer": "Comets are often described as \"dirty snowballs\" because they are icy bodies containing various frozen volatile compounds such as water, ammonia, methane, and carbon dioxide, along with dust and rocky materials [168_c0].",
+      "citedChunkIds": [
+        "168_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "query": "What is the term for the point in an orbit closest to the Sun?",
+      "retrievedIds": [
+        "76455_c0",
+        "18034_c0",
+        "76551_c0",
+        "76455_c1",
+        "397958_c0"
+      ],
+      "recallHit": true,
+      "answer": "The term for the point in an orbit closest to the Sun is perihelion [18034_c0].",
+      "citedChunkIds": [
+        "18034_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "query": "Which physical laws govern the motion of a planet in an elliptical orbit?",
+      "retrievedIds": [
+        "748553_c0",
+        "520645_c0",
+        "748552_c0",
+        "6251_c1",
+        "207225_c0"
+      ],
+      "recallHit": true,
+      "answer": "The motion of a planet in an elliptical orbit is governed by Kepler's laws of planetary motion [520645_c0].",
+      "citedChunkIds": [
+        "520645_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "query": "How far from Earth does the James Webb Space Telescope orbit?",
+      "retrievedIds": [
+        "397931_c0",
+        "397958_c1",
+        "397931_c1",
+        "348251_c0",
+        "3944_c0"
+      ],
+      "recallHit": true,
+      "answer": "The James Webb Space Telescope orbits about four times farther away from Earth than the moon [397931_c1].",
+      "citedChunkIds": [
+        "397931_c1"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "query": "Which Apollo mission was the third to land astronauts on the Moon?",
+      "retrievedIds": [
+        "191479_c0",
+        "357579_c0",
+        "24512_c2",
+        "357582_c0",
+        "24510_c3"
+      ],
+      "recallHit": true,
+      "answer": "Apollo 14 was the third mission to land on the Moon [191479_c0].",
+      "citedChunkIds": [
+        "191479_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "query": "What is the name of Neptune's outer ring that contains ring arcs?",
+      "retrievedIds": [
+        "67821_c4",
+        "67821_c1",
+        "67821_c3",
+        "67821_c2",
+        "558_c6"
+      ],
+      "recallHit": false,
+      "answer": "The outer ring that contains ring arcs is the Adams ring [67821_c4].",
+      "citedChunkIds": [
+        "67821_c4"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "query": "What happened to Neptune's clouds in August 2023?",
+      "retrievedIds": [
+        "558_c6",
+        "558_c5",
+        "67377_c1",
+        "558_c0",
+        "558_c9"
+      ],
+      "recallHit": true,
+      "answer": "In August 2023, the clouds vanished on Neptune. The possible reason is a solar flare. [558_c6]",
+      "citedChunkIds": [
+        "558_c6"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "query": "Which rocket sent Apollo astronauts to the Moon?",
+      "retrievedIds": [
+        "116865_c0",
+        "124791_c0",
+        "24510_c3",
+        "24512_c2",
+        "118732_c0"
+      ],
+      "recallHit": true,
+      "answer": "The Saturn V rocket sent Apollo astronauts to the Moon [118732_c0].",
+      "citedChunkIds": [
+        "118732_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 2
+    },
+    {
+      "id": "q23",
+      "type": "complex",
+      "query": "Compare the crewed Vostok 1 flight and the uncrewed Mariner 9 mission in terms of launch year and destination.",
+      "retrievedIds": [
+        "308750_c0",
+        "187969_c0",
+        "357660_c0",
+        "305684_c0",
+        "305631_c0"
+      ],
+      "recallHit": true,
+      "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+      "citedChunkIds": [],
+      "isRefusal": true,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q24",
+      "type": "complex",
+      "query": "How do elliptical orbits and circular orbits differ in shape while still following the same physical laws?",
+      "retrievedIds": [
+        "748552_c0",
+        "748553_c0",
+        "76456_c0",
+        "6251_c1",
+        "520645_c0"
+      ],
+      "recallHit": true,
+      "answer": "Elliptical orbits and circular orbits differ in shape by the value of their eccentricity. In an elliptical orbit, the eccentricity is greater than 0 but less than 1 [76456_c0]. In contrast, a circular orbit has an eccentricity of exactly 0 [748552_c0]. Both types of orbits follow Kepler's laws, which describe the motion of planets around the sun [520645_c0].",
+      "citedChunkIds": [
+        "76456_c0",
+        "748552_c0",
+        "520645_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q25",
+      "type": "complex",
+      "query": "What happened during Apollo 13 in 1970 and which mission followed it to land on the Moon in early 1971?",
+      "retrievedIds": [
+        "191479_c0",
+        "24510_c4",
+        "24512_c2",
+        "115532_c0",
+        "357584_c0"
+      ],
+      "recallHit": true,
+      "answer": "During Apollo 13 in 1970, a faulty oxygen tank exploded, damaging the Service Module and causing a loss of oxygen and electrical power. The astronauts were short on oxygen and had to use the Lunar Module as a lifeboat. They approached Earth without the ability to use their parachutes due to potential battery failure from the cold, but managed to return safely. [115532_c0]\n\nThe mission that followed Apollo 13 to land on the Moon in early 1971 was Apollo 14. [24510_c4]",
+      "citedChunkIds": [
+        "115532_c0",
+        "24510_c4"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q26",
+      "type": "complex",
+      "query": "Describe Neptune's outer Adams Ring and what happened to Neptune's clouds in August 2023.",
+      "retrievedIds": [
+        "558_c6",
+        "67821_c1",
+        "67821_c4",
+        "67821_c0",
+        "67821_c3"
+      ],
+      "recallHit": true,
+      "answer": "Neptune's outer Adams Ring is a thin outer ring, although it is very hard to see in comparison to the rings of Saturn or Uranus [67821_c1]. In August 2023, the clouds on Neptune vanished, possibly due to a solar flare, as cloud activity on the planet is related to solar cycles [558_c6].",
+      "citedChunkIds": [
+        "67821_c1",
+        "558_c6"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q27",
+      "type": "complex",
+      "query": "Which spacecraft first visited Pluto and what was the first spacecraft to orbit Mars?",
+      "retrievedIds": [
+        "303262_c1",
+        "357361_c0",
+        "820031_c0",
+        "369574_c0",
+        "119571_c0"
+      ],
+      "recallHit": false,
+      "answer": "The first spacecraft to orbit Mars was Mariner 9 [357361_c0].\n\nThe first spacecraft to visit Pluto was Pioneer 10 [369574_c0].",
+      "citedChunkIds": [
+        "357361_c0",
+        "369574_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q28",
+      "type": "complex",
+      "query": "How does a comet's composition relate to its perihelion point when orbiting the Sun?",
+      "retrievedIds": [
+        "18034_c0",
+        "76551_c0",
+        "76455_c0",
+        "168_c0",
+        "704788_c14"
+      ],
+      "recallHit": true,
+      "answer": "Comets are icy bodies orbiting the Sun [168_c0]. When a comet approaches the Sun, the ices begin to sublime from its surface, forming tails of gas and dust, and a coma [704788_c14]. This process occurs as the comet reaches its perihelion, the point in its orbit that is nearest to the Sun [18034_c0]. Thus, a comet's icy composition is more exposed and active at its perihelion point.",
+      "citedChunkIds": [
+        "168_c0",
+        "704788_c14",
+        "18034_c0"
+      ],
+      "isRefusal": false,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q29",
+      "type": "negative",
+      "query": "What is the traditional recipe for making pistachio gelato at home?",
+      "retrievedIds": [
+        "157818_c0",
+        "484257_c0",
+        "105307_c2",
+        "43158_c0",
+        "68758_c0"
+      ],
+      "recallHit": null,
+      "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+      "citedChunkIds": [],
+      "isRefusal": true,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q30",
+      "type": "negative",
+      "query": "Who won the UEFA Champions League final in 2024 and what was the score?",
+      "retrievedIds": [
+        "134128_c0",
+        "238740_c0",
+        "194479_c0",
+        "192277_c0",
+        "873011_c0"
+      ],
+      "recallHit": null,
+      "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+      "citedChunkIds": [],
+      "isRefusal": true,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q31",
+      "type": "negative",
+      "query": "How do you configure BitLocker drive encryption on Windows 11 Pro?",
+      "retrievedIds": [
+        "50492_c0",
+        "991738_c1",
+        "377687_c0",
+        "860846_c0",
+        "455197_c0"
+      ],
+      "recallHit": null,
+      "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+      "citedChunkIds": [],
+      "isRefusal": true,
+      "contractValid": true,
+      "attempts": 1
+    },
+    {
+      "id": "q32",
+      "type": "negative",
+      "query": "What are the main symptoms and treatment options for acute bronchitis?",
+      "retrievedIds": [
+        "892314_c0",
+        "370111_c1",
+        "5940_c7",
+        "383822_c2",
+        "46958_c0"
+      ],
+      "recallHit": null,
+      "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+      "citedChunkIds": [],
+      "isRefusal": true,
+      "contractValid": true,
+      "attempts": 1
+    }
+  ]
+}

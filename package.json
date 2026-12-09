@@ -1,16 +1,34 @@
 {
   "name": "rag-project-kozhanov",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "AstroRAG — hybrid Retrieval-Augmented Generation CLI assistant in Node.js and TypeScript",
+  "main": "src/cli/ask.ts",
   "scripts": {
     "ingest:local": "tsx src/ingestion/parse-local.ts",
     "ingest:clean": "tsx src/ingestion/clean-corpus.ts",
     "ingest:chunk": "tsx src/ingestion/chunk-corpus.ts",
-    "ingest:datacard": "tsx src/ingestion/generate-datacard.ts"
+    "ingest:datacard": "tsx src/ingestion/generate-datacard.ts",
+    "index:build": "tsx src/embeddings/build-index.ts",
+    "search": "tsx src/retrieval/search.ts",
+    "search:compare": "tsx src/retrieval/compare-retrievers.ts",
+    "ask": "tsx src/cli/ask.ts",
+    "eval:recall": "tsx src/retrieval/evaluate.ts",
+    "eval:gold": "tsx src/evaluation/eval-gold.ts",
+    "eval:behavioral": "tsx src/evaluation/behavioral-tests.ts",
+    "eval:metamorphic": "tsx src/evaluation/metamorphic-tests.ts",
+    "eval:injection": "tsx src/evaluation/injection-tests.ts",
+    "eval:all": "npm run eval:gold && npm run eval:behavioral && npm run eval:metamorphic && npm run eval:injection"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "rag",
+    "hybrid-search",
+    "bm25",
+    "rrf",
+    "ollama",
+    "transformers",
+    "typescript"
+  ],
+  "author": "Oleksandr Kozhanov",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {

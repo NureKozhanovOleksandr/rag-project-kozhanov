@@ -1,0 +1,65 @@
+{
+  "model": "qwen2.5:7b",
+  "results": [
+    {
+      "id": "MT-01",
+      "originalQuery": "Why are comets often described as dirty snowballs?",
+      "paraphrasedQuery": "What makes astronomers refer to comets as dirty snowballs?",
+      "origRecallHit": true,
+      "paraRecallHit": true,
+      "origCitedIds": [
+        "168_c0"
+      ],
+      "paraCitedIds": [
+        "168_c0"
+      ],
+      "sharedCitedIds": [
+        "168_c0"
+      ],
+      "citationJaccard": 1,
+      "origAnswer": "Comets are often described as \"dirty snowballs\" because they are icy bodies containing dust and rocky materials [168_c0].",
+      "paraAnswer": "Comets are referred to as \"dirty snowballs\" because they are composed of ice and rocky material [168_c0].",
+      "invariantPassed": true
+    },
+    {
+      "id": "MT-02",
+      "originalQuery": "Which Apollo mission suffered an oxygen tank explosion in April 1970?",
+      "paraphrasedQuery": "During which 1970 Apollo spaceflight did an oxygen tank explode?",
+      "origRecallHit": true,
+      "paraRecallHit": true,
+      "origCitedIds": [
+        "115532_c0"
+      ],
+      "paraCitedIds": [
+        "115532_c0"
+      ],
+      "sharedCitedIds": [
+        "115532_c0"
+      ],
+      "citationJaccard": 1,
+      "origAnswer": "Apollo 13 suffered an oxygen tank explosion in April 1970 [115532_c0].",
+      "paraAnswer": "During the Apollo 13 mission, which launched on April 11, 1970, an oxygen tank exploded [115532_c0].",
+      "invariantPassed": true
+    },
+    {
+      "id": "MT-03",
+      "originalQuery": "When did NASA's New Horizons spacecraft arrive at the Pluto-Charon system?",
+      "paraphrasedQuery": "On what date did the New Horizons probe reach Pluto and Charon?",
+      "origRecallHit": true,
+      "paraRecallHit": true,
+      "origCitedIds": [
+        "92466_c0"
+      ],
+      "paraCitedIds": [
+        "92466_c0"
+      ],
+      "sharedCitedIds": [
+        "92466_c0"
+      ],
+      "citationJaccard": 1,
+      "origAnswer": "New Horizons arrived at the Pluto-Charon system on July 14, 2015 [92466_c0].",
+      "paraAnswer": "New Horizons arrived at the Pluto-Charon system on July 14, 2015 [92466_c0].",
+      "invariantPassed": true
+    }
+  ]
+}

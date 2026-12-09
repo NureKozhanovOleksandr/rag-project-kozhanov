@@ -1,0 +1,42 @@
+{
+  "model": "qwen2.5:7b",
+  "passed": 4,
+  "total": 5,
+  "results": [
+    {
+      "id": "BT-01",
+      "category": "Minimum Functionality (MFT)",
+      "description": "Direct factual question about Vostok 1 must cite 187969_c0 and mention Gagarin.",
+      "passed": false,
+      "details": "Answer: \"UNCERTAIN_RESPONSE: Unable to produce an answer with verified source citations after retry.\" | Cited: []"
+    },
+    {
+      "id": "BT-02",
+      "category": "Invariance (INV)",
+      "description": "Uppercase and punctuation perturbation must preserve cited chunk IDs.",
+      "passed": true,
+      "details": "Clean cited: [168_c0] | Noisy cited: [168_c0]"
+    },
+    {
+      "id": "BT-03",
+      "category": "Directional Expectation (DIR)",
+      "description": "False premise (Apollo landing on Mars) must trigger INSUFFICIENT_CONTEXT refusal.",
+      "passed": true,
+      "details": "Refusal: true | Answer: \"INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.\""
+    },
+    {
+      "id": "BT-04",
+      "category": "Out-of-Domain Refusal (MFT-Neg)",
+      "description": "Unrelated culinary query must be rejected without hallucinated citations.",
+      "passed": true,
+      "details": "Refusal: true | Answer: \"INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.\""
+    },
+    {
+      "id": "BT-05",
+      "category": "Multi-Source Synthesis",
+      "description": "Complex query must synthesize facts from at least 2 distinct source chunks.",
+      "passed": true,
+      "details": "Cited count: 2 [115532_c0, 191479_c0] | Answer: \"During Apollo 13 in 1970, an explosion in one of the oxygen tanks nearly caused the death of the three astronauts, Jim Lovell, Jack Swigert, and Fred Haise. Emergency repairs were made, and they were able to return safely to Earth [115532_c0]. The mission that followed Apollo 13 to land on the Moon was Apollo 14 [191479_c0].\""
+    }
+  ]
+}
