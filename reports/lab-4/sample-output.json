@@ -1,0 +1,45 @@
+{
+  "query": "What is the best recipe for pistachio ice cream?",
+  "model": "qwen2.5:7b",
+  "topK": 4,
+  "retrieved": [
+    {
+      "rank": 1,
+      "chunkId": "420596_c0",
+      "title": "Ice sheet",
+      "rrfScore": 0.032258,
+      "denseRank": 2,
+      "bm25Rank": 2
+    },
+    {
+      "rank": 2,
+      "chunkId": "157818_c0",
+      "title": "Caesar salad",
+      "rrfScore": 0.031545,
+      "denseRank": 6,
+      "bm25Rank": 1
+    },
+    {
+      "rank": 3,
+      "chunkId": "639_c2",
+      "title": "Planet",
+      "rrfScore": 0.028577,
+      "denseRank": 9,
+      "bm25Rank": 11
+    },
+    {
+      "rank": 4,
+      "chunkId": "119721_c0",
+      "title": "Makemake (dwarf planet)",
+      "rrfScore": 0.016393,
+      "denseRank": 1,
+      "bm25Rank": null
+    }
+  ],
+  "answer": "INSUFFICIENT_CONTEXT: The provided documents do not contain enough information to answer this question.",
+  "citedChunkIds": [],
+  "isRefusal": true,
+  "contractValid": true,
+  "attempts": 1,
+  "validationError": null
+}
