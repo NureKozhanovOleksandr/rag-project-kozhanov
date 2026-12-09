@@ -1,0 +1,7 @@
+{
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "count": 2198,
+  "dimension": 384,
+  "metric": "cosine",
+  "createdAt": "2026-12-08T21:42:22.660Z"
+}
